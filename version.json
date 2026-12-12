@@ -1,12 +1,12 @@
 {
-	"version": "2.0.0",
-	"notes": "VIRUS V2: IA de enemigos que navega el mapa, CBTIS real desde el croquis con edificios entrables, armas especiales (Globber, Railgun laser, Decorador) y armeria, controles tactiles rediseñados y actualizador integrado.",
+	"version": "2.0.1",
+	"notes": "VIRUS V2.0.1: UI centrada en pantallas anchas y mejoras táctiles. Incluye la IA de enemigos que navega el mapa, el CBTIS real desde el croquis, las armas especiales y la armería, y el actualizador integrado.",
 	"android": {
-		"url": "https://github.com/Ianxd1509/AC/releases/download/v2.0.0/virus.apk",
-		"sha256": "63fde22c61805feb829c411417d32ee58f7b0cd4fce929b032fd0d612adbe3d1"
+		"url": "https://github.com/Ianxd1509/AC/releases/download/v2.0.1/virus.apk",
+		"sha256": "c3e253aaceafc40330d3236616c88b68f40781b5c51a9fc37e3c0d15360c7c63"
 	},
 	"windows": {
-		"url": "https://github.com/Ianxd1509/AC/releases/download/v2.0.0/virus_windows.zip",
-		"sha256": "a486b526e28a424194f17e40ea0fb20fa166a70d4f37aea141fe2642e870e830"
+		"url": "https://github.com/Ianxd1509/AC/releases/download/v2.0.1/virus_windows.zip",
+		"sha256": "4186730e1eb5e6471eb25621c63eaffe35aa69ede82ff21c4e7616df819c571c"
 	}
 }
