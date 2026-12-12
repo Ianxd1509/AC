@@ -1,12 +1,12 @@
 {
-	"version": "2.0.3",
-	"notes": "VIRUS V2.0.3: retrato del jefe de oleada arreglado, agua de Playa visible, laser oculto en pausa, Bosque con arbustos/rocas/setas/lago/hojas y Playa con orilla animada, sombrillas y madera.",
+	"version": "2.0.4",
+	"notes": "VIRUS V2.0.4: el APK vuelve a tener el permiso INTERNET (antes Android no podia conectar con el canal de actualizaciones) y el plugin de instalacion declara el permiso de apps desconocidas.",
 	"android": {
-		"url": "https://github.com/Ianxd1509/AC/releases/download/v2.0.3/virus.apk",
-		"sha256": "a979c8b9116b34374b901c5f120834e4269be1b0a1e72cb1e463bbe421463dd8"
+		"url": "https://github.com/Ianxd1509/AC/releases/download/v2.0.4/virus.apk",
+		"sha256": "01c45e3eadb542b96b1e8da0d1c4e88c4174f3ce18afa4575745c0e65775ad06"
 	},
 	"windows": {
-		"url": "https://github.com/Ianxd1509/AC/releases/download/v2.0.3/virus_windows.zip",
-		"sha256": "f6f3cfb4615c180ed03c14df021f605a08d668d0b6df05a326e2399e2fba1b83"
+		"url": "https://github.com/Ianxd1509/AC/releases/download/v2.0.4/virus_windows.zip",
+		"sha256": "79121893b2a82e0fa7851f3400a1980486e6ba6843b421902572ad2659c14ec3"
 	}
 }
