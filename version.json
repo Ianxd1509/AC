@@ -1,12 +1,12 @@
 {
-	"version": "2.0.2",
-	"notes": "VIRUS V2.0.2: cabecera del menu reacomodada (el subtitulo ya no se solapa con el titulo ni con el primer boton). Incluye la IA de enemigos, el CBTIS real, las armas especiales, la armeria, el tactil y el actualizador.",
+	"version": "2.0.3",
+	"notes": "VIRUS V2.0.3: retrato del jefe de oleada arreglado, agua de Playa visible, laser oculto en pausa, Bosque con arbustos/rocas/setas/lago/hojas y Playa con orilla animada, sombrillas y madera.",
 	"android": {
-		"url": "https://github.com/Ianxd1509/AC/releases/download/v2.0.2/virus.apk",
-		"sha256": "6e81da4f9ec89f8a1aa485fa3949631a67434455d6b1222d0dc1304ea11cddc4"
+		"url": "https://github.com/Ianxd1509/AC/releases/download/v2.0.3/virus.apk",
+		"sha256": "a979c8b9116b34374b901c5f120834e4269be1b0a1e72cb1e463bbe421463dd8"
 	},
 	"windows": {
-		"url": "https://github.com/Ianxd1509/AC/releases/download/v2.0.2/virus_windows.zip",
-		"sha256": "5ccc1a73e42686fba4dbfa355cf88dd19a7d4434c4c391f94df90f6512c44db9"
+		"url": "https://github.com/Ianxd1509/AC/releases/download/v2.0.3/virus_windows.zip",
+		"sha256": "f6f3cfb4615c180ed03c14df021f605a08d668d0b6df05a326e2399e2fba1b83"
 	}
 }
