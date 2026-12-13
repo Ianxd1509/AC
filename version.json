@@ -1,12 +1,12 @@
-{
-	"version": "2.0.5",
-	"notes": "VIRUS V2.0.5: HUD adaptativo al tacto, ataque de area de los jefes, comparador en la armeria, sonido propio por arma y perks ampliados (alcance del laser, duracion de la zona y rebotes).",
-	"android": {
-		"url": "https://github.com/Ianxd1509/AC/releases/download/v2.0.5/virus.apk",
-		"sha256": "3453041a72df801a44daa612acf709d6bff2654377c5b2e3f8dd3f1c941e1a55"
-	},
-	"windows": {
-		"url": "https://github.com/Ianxd1509/AC/releases/download/v2.0.5/virus_windows.zip",
-		"sha256": "1378753325d78ba43c78e1cfeb9fa8cafde6543ca2d68cce407db74f083395c5"
-	}
+﻿{
+    "version":  "2.0.6",
+    "notes":  "VIRUS V2.0.6: instalacion automatica del APK en Android (plugin nativo), pantalla de ACTUALIZACIONES migrada a .tscn, pagina del Release en el navegador de respaldo, confirmacion de compra en la armeria y plugin firmado con la keystore de release.",
+    "android":  {
+                    "url":  "https://github.com/Ianxd1509/AC/releases/download/v2.0.6/virus.apk",
+                    "sha256":  "def2e5ccf6996a6e357dd452653290b9279c7a34092f41aa3f2dd3662b88759a"
+                },
+    "windows":  {
+                    "url":  "https://github.com/Ianxd1509/AC/releases/download/v2.0.6/virus_windows.zip",
+                    "sha256":  "554cc4d2e8a1bcb373ef08e915baa0961f175d7c13d0e18949e5d00d30ead099"
+                }
 }
