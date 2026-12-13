@@ -1,12 +1,12 @@
 {
-    "version":  "2.0.7",
-    "notes":  "VIRUS V2.0.7: migracion completa de los menus a .tscn con contenedores, mejora grafica de toda la UI (jerarquia de botones, cabecera y footer, ambiente por pantalla, tipografia accesible), arte de las armas redisenado, optimizacion del bucle de partida (A*, separacion, colisiones y FX) y documento de rendimiento.",
+    "version":  "2.0.8",
+    "notes":  "VIRUS V2.0.8: arreglada la descarga del actualizador (timeout en APK/ZIP grandes), la tienda refresca cartera y botones al comprar, boton PAUSA en tactil y cuenta atras de preparacion con aviso de salto. Incluye la migracion B completa, la mejora grafica de menus y la optimizacion del bucle.",
     "android":  {
-                    "url":  "https://github.com/Ianxd1509/AC/releases/download/v2.0.7/virus.apk",
-                    "sha256":  "e0d3066ed381429f83a372fd09e3704deb79fc30ac6b7592fde182108c9ae7dc"
+                    "url":  "https://github.com/Ianxd1509/AC/releases/download/v2.0.8/virus.apk",
+                    "sha256":  "3b7e3f1efb4fa11bc47b1de261056996db458ffb82291bc5b445004a2d1110a7"
                 },
     "windows":  {
-                    "url":  "https://github.com/Ianxd1509/AC/releases/download/v2.0.7/virus_windows.zip",
-                    "sha256":  "e585c6f6116d2f016073c462440e6e08ec5c3971c17bb613bcd0c0899d6fa965"
+                    "url":  "https://github.com/Ianxd1509/AC/releases/download/v2.0.8/virus_windows.zip",
+                    "sha256":  "5dd9b65edcd033f099cdd78cb553b09f4ac4878fe9e7ac35b03ea7a8210800cf"
                 }
 }
