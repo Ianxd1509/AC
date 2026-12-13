@@ -1,12 +1,12 @@
-﻿{
-    "version":  "2.0.6",
-    "notes":  "VIRUS V2.0.6: instalacion automatica del APK en Android (plugin nativo), pantalla de ACTUALIZACIONES migrada a .tscn, pagina del Release en el navegador de respaldo, confirmacion de compra en la armeria y plugin firmado con la keystore de release.",
+{
+    "version":  "2.0.7",
+    "notes":  "VIRUS V2.0.7: migracion completa de los menus a .tscn con contenedores, mejora grafica de toda la UI (jerarquia de botones, cabecera y footer, ambiente por pantalla, tipografia accesible), arte de las armas redisenado, optimizacion del bucle de partida (A*, separacion, colisiones y FX) y documento de rendimiento.",
     "android":  {
-                    "url":  "https://github.com/Ianxd1509/AC/releases/download/v2.0.6/virus.apk",
-                    "sha256":  "def2e5ccf6996a6e357dd452653290b9279c7a34092f41aa3f2dd3662b88759a"
+                    "url":  "https://github.com/Ianxd1509/AC/releases/download/v2.0.7/virus.apk",
+                    "sha256":  "e0d3066ed381429f83a372fd09e3704deb79fc30ac6b7592fde182108c9ae7dc"
                 },
     "windows":  {
-                    "url":  "https://github.com/Ianxd1509/AC/releases/download/v2.0.6/virus_windows.zip",
-                    "sha256":  "554cc4d2e8a1bcb373ef08e915baa0961f175d7c13d0e18949e5d00d30ead099"
+                    "url":  "https://github.com/Ianxd1509/AC/releases/download/v2.0.7/virus_windows.zip",
+                    "sha256":  "e585c6f6116d2f016073c462440e6e08ec5c3971c17bb613bcd0c0899d6fa965"
                 }
 }
