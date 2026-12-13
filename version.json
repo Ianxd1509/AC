@@ -1,12 +1,12 @@
 {
-	"version": "2.0.4",
-	"notes": "VIRUS V2.0.4: el APK vuelve a tener el permiso INTERNET (antes Android no podia conectar con el canal de actualizaciones) y el plugin de instalacion declara el permiso de apps desconocidas.",
+	"version": "2.0.5",
+	"notes": "VIRUS V2.0.5: HUD adaptativo al tacto, ataque de area de los jefes, comparador en la armeria, sonido propio por arma y perks ampliados (alcance del laser, duracion de la zona y rebotes).",
 	"android": {
-		"url": "https://github.com/Ianxd1509/AC/releases/download/v2.0.4/virus.apk",
-		"sha256": "01c45e3eadb542b96b1e8da0d1c4e88c4174f3ce18afa4575745c0e65775ad06"
+		"url": "https://github.com/Ianxd1509/AC/releases/download/v2.0.5/virus.apk",
+		"sha256": "3453041a72df801a44daa612acf709d6bff2654377c5b2e3f8dd3f1c941e1a55"
 	},
 	"windows": {
-		"url": "https://github.com/Ianxd1509/AC/releases/download/v2.0.4/virus_windows.zip",
-		"sha256": "79121893b2a82e0fa7851f3400a1980486e6ba6843b421902572ad2659c14ec3"
+		"url": "https://github.com/Ianxd1509/AC/releases/download/v2.0.5/virus_windows.zip",
+		"sha256": "1378753325d78ba43c78e1cfeb9fa8cafde6543ca2d68cce407db74f083395c5"
 	}
 }
