@@ -1,12 +1,12 @@
 {
-    "version":  "2.0.9",
-    "notes":  "VIRUS V2.0.9: Q/Z/X solo con cooldown de tiempo, reworks de Eder (Road Roller y rafaga JoJo), Obed (Monika y pincel), Irvin (Hammster y Takis), Randy (Boing) y Diego (tokens de tienda gratis), IA de enemigos mejorada (roles, esquiva predictiva, desatasco), firmas por tipo, jefes con invocacion y resistencia, y arreglo del cierre de la tienda con [F].",
+    "version":  "2.0.10",
+    "notes":  "VIRUS V2.0.10: los drops ya no entregan armas especiales (Globber solo por gacha de Paquito y Railgun/Sierra solo con bytes en la armeria), los drops sin armas base dan vida, municion o bytes, y Monika amplia su area (radio 140).",
     "android":  {
-                    "url":  "https://github.com/Ianxd1509/AC/releases/download/v2.0.9/virus.apk",
-                    "sha256":  "70c6c137fafaaa559c54b0d6cb0133d3a34eff132c8ed89967bed15aa36f8aaf"
+                    "url":  "https://github.com/Ianxd1509/AC/releases/download/v2.0.10/virus.apk",
+                    "sha256":  "db4265ab7188ddcae3393b63d77353b9edbbcd20ca2705ec5bc19cc47a295d1d"
                 },
     "windows":  {
-                    "url":  "https://github.com/Ianxd1509/AC/releases/download/v2.0.9/virus_windows.zip",
-                    "sha256":  "cf76f6ea792d1b860d930e73888296af78c61aab34fdaaa8953974660c485b3b"
+                    "url":  "https://github.com/Ianxd1509/AC/releases/download/v2.0.10/virus_windows.zip",
+                    "sha256":  "bf9f49766cf19e226038cd934530a95f03e01f36a1645768eb768a7269a1e709"
                 }
 }
