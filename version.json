@@ -1,12 +1,12 @@
 {
-    "version":  "2.0.8",
-    "notes":  "VIRUS V2.0.8: arreglada la descarga del actualizador (timeout en APK/ZIP grandes), la tienda refresca cartera y botones al comprar, boton PAUSA en tactil y cuenta atras de preparacion con aviso de salto. Incluye la migracion B completa, la mejora grafica de menus y la optimizacion del bucle.",
+    "version":  "2.0.9",
+    "notes":  "VIRUS V2.0.9: Q/Z/X solo con cooldown de tiempo, reworks de Eder (Road Roller y rafaga JoJo), Obed (Monika y pincel), Irvin (Hammster y Takis), Randy (Boing) y Diego (tokens de tienda gratis), IA de enemigos mejorada (roles, esquiva predictiva, desatasco), firmas por tipo, jefes con invocacion y resistencia, y arreglo del cierre de la tienda con [F].",
     "android":  {
-                    "url":  "https://github.com/Ianxd1509/AC/releases/download/v2.0.8/virus.apk",
-                    "sha256":  "3b7e3f1efb4fa11bc47b1de261056996db458ffb82291bc5b445004a2d1110a7"
+                    "url":  "https://github.com/Ianxd1509/AC/releases/download/v2.0.9/virus.apk",
+                    "sha256":  "70c6c137fafaaa559c54b0d6cb0133d3a34eff132c8ed89967bed15aa36f8aaf"
                 },
     "windows":  {
-                    "url":  "https://github.com/Ianxd1509/AC/releases/download/v2.0.8/virus_windows.zip",
-                    "sha256":  "5dd9b65edcd033f099cdd78cb553b09f4ac4878fe9e7ac35b03ea7a8210800cf"
+                    "url":  "https://github.com/Ianxd1509/AC/releases/download/v2.0.9/virus_windows.zip",
+                    "sha256":  "cf76f6ea792d1b860d930e73888296af78c61aab34fdaaa8953974660c485b3b"
                 }
 }
