@@ -1,12 +1,12 @@
 {
-    "version":  "2.0.10",
-    "notes":  "VIRUS V2.0.10: los drops ya no entregan armas especiales (Globber solo por gacha de Paquito y Railgun/Sierra solo con bytes en la armeria), los drops sin armas base dan vida, municion o bytes, y Monika amplia su area (radio 140).",
+    "version":  "2.0.11",
+    "notes":  "VIRUS V2.0.11: los 18 tipos de enemigo muestran su foto (incluye Vicente/Compilador, divisor y camuflaje), Boing de Randy y Takis de Irvin, Monika con mas area, Q/Z/X solo con cooldown de tiempo, boton tactil SALTAR en la preparacion, stand de The World dorado y diagnostico F3 simplificado.",
     "android":  {
-                    "url":  "https://github.com/Ianxd1509/AC/releases/download/v2.0.10/virus.apk",
-                    "sha256":  "db4265ab7188ddcae3393b63d77353b9edbbcd20ca2705ec5bc19cc47a295d1d"
+                    "url":  "https://github.com/Ianxd1509/AC/releases/download/v2.0.11/virus.apk",
+                    "sha256":  "03fa4c1921aa445be263442278d8f7f6ee655e8fefa3205ac7afa0802ff9c3f1"
                 },
     "windows":  {
-                    "url":  "https://github.com/Ianxd1509/AC/releases/download/v2.0.10/virus_windows.zip",
-                    "sha256":  "bf9f49766cf19e226038cd934530a95f03e01f36a1645768eb768a7269a1e709"
+                    "url":  "https://github.com/Ianxd1509/AC/releases/download/v2.0.11/virus_windows.zip",
+                    "sha256":  "0bd4fa0a1aecfa1868b3636364238f893958efa8efbdeef1b7101aee6df7c307"
                 }
 }
