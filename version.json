@@ -1,12 +1,12 @@
 {
-    "version":  "2.0.11",
-    "notes":  "VIRUS V2.0.11: los 18 tipos de enemigo muestran su foto (incluye Vicente/Compilador, divisor y camuflaje), Boing de Randy y Takis de Irvin, Monika con mas area, Q/Z/X solo con cooldown de tiempo, boton tactil SALTAR en la preparacion, stand de The World dorado y diagnostico F3 simplificado.",
+    "version":  "2.0.12",
+    "notes":  "VIRUS V2.0.12: pantalla de carga renovada (Matrix, virus y CRT, retrato y mapa de la run, barra con fases y consejos), aviso de actualizacion en el menu con VER/LUEGO, enemigos con sus fotos mas grandes, nuevo Explosivo V2 que se pega al jugador y detona (radio 100, dano 10), torreta comprable en la tienda de Oscar (max. 6), Hammster de Irvin dura 50 s y su X baja a 2 min, apisonadora de Eder mas robusta sobre muros y reentradas, y optimizaciones del bucle (rejilla espacial, A* octil, director de dificultad) con el nuevo Mimic.",
     "android":  {
-                    "url":  "https://github.com/Ianxd1509/AC/releases/download/v2.0.11/virus.apk",
-                    "sha256":  "03fa4c1921aa445be263442278d8f7f6ee655e8fefa3205ac7afa0802ff9c3f1"
+                    "url":  "https://github.com/Ianxd1509/AC/releases/download/v2.0.12/virus.apk",
+                    "sha256":  "38fd987ea7987065f18c89f631b859647acdf335592efb15889fd2e4b4e29e87"
                 },
     "windows":  {
-                    "url":  "https://github.com/Ianxd1509/AC/releases/download/v2.0.11/virus_windows.zip",
-                    "sha256":  "0bd4fa0a1aecfa1868b3636364238f893958efa8efbdeef1b7101aee6df7c307"
+                    "url":  "https://github.com/Ianxd1509/AC/releases/download/v2.0.12/virus_windows.zip",
+                    "sha256":  "0c96356e6d2436776159d10f3726abf1a1ed8a3cda206804426b15c748dc103b"
                 }
 }
