@@ -1,12 +1,12 @@
-{
-    "version":  "2.0.12",
-    "notes":  "VIRUS V2.0.12: pantalla de carga renovada (Matrix, virus y CRT, retrato y mapa de la run, barra con fases y consejos), aviso de actualizacion en el menu con VER/LUEGO, enemigos con sus fotos mas grandes, nuevo Explosivo V2 que se pega al jugador y detona (radio 100, dano 10), torreta comprable en la tienda de Oscar (max. 6), Hammster de Irvin dura 50 s y su X baja a 2 min, apisonadora de Eder mas robusta sobre muros y reentradas, y optimizaciones del bucle (rejilla espacial, A* octil, director de dificultad) con el nuevo Mimic.",
+﻿{
+    "version":  "2.0.13",
+    "notes":  "VIRUS V2.0.13: dificultad muy subida (mas vida, dano y cadencia de enemigos y jefes; FACIL/NORMAL/DURO reajustadas), IA mejorada (escuadrones que cercan, huida que rodea muros, perfiles por enemigo y una segunda habilidad por tipo), Vicente el jefe final se adapta a tus armas, habilidades, personaje y mejoras y al limite compila una segunda forma con arena que se cierra, jefes con nuevos patrones, drops que caducan a los 40 s y municion +100, nuevos logros, mas decoracion en el CBTIS, icono nuevo y fotos de enemigos mas nitidas.",
     "android":  {
-                    "url":  "https://github.com/Ianxd1509/AC/releases/download/v2.0.12/virus.apk",
-                    "sha256":  "38fd987ea7987065f18c89f631b859647acdf335592efb15889fd2e4b4e29e87"
+                    "url":  "https://github.com/Ianxd1509/AC/releases/download/v2.0.13/virus.apk",
+                    "sha256":  "90706cf55646f13aae1f30aed20dbc94cb86fa7260201485b7f00270f366c6be"
                 },
     "windows":  {
-                    "url":  "https://github.com/Ianxd1509/AC/releases/download/v2.0.12/virus_windows.zip",
-                    "sha256":  "0c96356e6d2436776159d10f3726abf1a1ed8a3cda206804426b15c748dc103b"
+                    "url":  "https://github.com/Ianxd1509/AC/releases/download/v2.0.13/virus_windows.zip",
+                    "sha256":  "b8a824f58a48bf2007df4d72243ae36c9af0a0d737ae57ae47013d7777011670"
                 }
 }
