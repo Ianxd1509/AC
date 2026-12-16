@@ -1,12 +1,12 @@
 ﻿{
-    "version":  "2.0.13",
-    "notes":  "VIRUS V2.0.13: dificultad muy subida (mas vida, dano y cadencia de enemigos y jefes; FACIL/NORMAL/DURO reajustadas), IA mejorada (escuadrones que cercan, huida que rodea muros, perfiles por enemigo y una segunda habilidad por tipo), Vicente el jefe final se adapta a tus armas, habilidades, personaje y mejoras y al limite compila una segunda forma con arena que se cierra, jefes con nuevos patrones, drops que caducan a los 40 s y municion +100, nuevos logros, mas decoracion en el CBTIS, icono nuevo y fotos de enemigos mas nitidas.",
+    "version":  "2.0.14",
+    "notes":  "VIRUS V2.0.14: kit renovado de Ian al 1000% (Salpicadura de Sal, Patada Voladora Anti-Esper y estado 1000% de Gratitud con medidor), cuchillos del Time Stop suspendidos en el aire que se lanzan al reanudar el tiempo, apisonadora de Eder mas grande que aplasta a los enemigos debajo y explosion ampliada, y correcciones del HUD.",
     "android":  {
-                    "url":  "https://github.com/Ianxd1509/AC/releases/download/v2.0.13/virus.apk",
-                    "sha256":  "90706cf55646f13aae1f30aed20dbc94cb86fa7260201485b7f00270f366c6be"
+                    "url":  "https://github.com/Ianxd1509/AC/releases/download/v2.0.14/virus.apk",
+                    "sha256":  "7e55c1bc512c1fc0be88ddd08674a47d1292daa37e36f979f10996c5bc873886"
                 },
     "windows":  {
-                    "url":  "https://github.com/Ianxd1509/AC/releases/download/v2.0.13/virus_windows.zip",
-                    "sha256":  "b8a824f58a48bf2007df4d72243ae36c9af0a0d737ae57ae47013d7777011670"
+                    "url":  "https://github.com/Ianxd1509/AC/releases/download/v2.0.14/virus_windows.zip",
+                    "sha256":  "f4163be1c03cb020a2d8d476c8f9d4402dd94e7b4532a772158a6c7f3eb77e61"
                 }
 }
