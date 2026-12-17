@@ -1,12 +1,12 @@
 ﻿{
-    "version":  "2.0.14",
-    "notes":  "VIRUS V2.0.14: kit renovado de Ian al 1000% (Salpicadura de Sal, Patada Voladora Anti-Esper y estado 1000% de Gratitud con medidor), cuchillos del Time Stop suspendidos en el aire que se lanzan al reanudar el tiempo, apisonadora de Eder mas grande que aplasta a los enemigos debajo y explosion ampliada, y correcciones del HUD.",
+    "version":  "2.0.15",
+    "notes":  "VIRUS V2.0.15: sistema de stands de Eder con flechas y Rokakakas (Killer Queen, Whitesnake y D4C, con sus formas Requiem Bites the Dust, Made in Heaven y Love Train), jefes aleatorios desde la oleada 5 con seis variantes, Vicente mejorado (barrido laser, prediccion de disparos, contraataque a la apisonadora y adaptacion a los stands), minimapa con muros y formas, autoguardado por oleada con CONTINUAR, calidad adaptativa, diez logros nuevos (63 en total), economia del menu reequilibrada y optimizacion del bucle con pool de balas y rejilla espacial.",
     "android":  {
-                    "url":  "https://github.com/Ianxd1509/AC/releases/download/v2.0.14/virus.apk",
-                    "sha256":  "7e55c1bc512c1fc0be88ddd08674a47d1292daa37e36f979f10996c5bc873886"
+                    "url":  "https://github.com/Ianxd1509/AC/releases/download/v2.0.15/virus.apk",
+                    "sha256":  "d7ca91c5edcf6fe8f0a6e9a66eceb6badaa19d674574beb70040b89da24307cc"
                 },
     "windows":  {
-                    "url":  "https://github.com/Ianxd1509/AC/releases/download/v2.0.14/virus_windows.zip",
-                    "sha256":  "f4163be1c03cb020a2d8d476c8f9d4402dd94e7b4532a772158a6c7f3eb77e61"
+                    "url":  "https://github.com/Ianxd1509/AC/releases/download/v2.0.15/virus_windows.zip",
+                    "sha256":  "90b0b5dd36d3e21d08afbdd6e2eaf7f322de615a6e2e3c22352b5697220a9b20"
                 }
 }
