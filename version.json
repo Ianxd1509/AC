@@ -1,12 +1,12 @@
 ﻿{
-    "version":  "2.0.15",
-    "notes":  "VIRUS V2.0.15: sistema de stands de Eder con flechas y Rokakakas (Killer Queen, Whitesnake y D4C, con sus formas Requiem Bites the Dust, Made in Heaven y Love Train), jefes aleatorios desde la oleada 5 con seis variantes, Vicente mejorado (barrido laser, prediccion de disparos, contraataque a la apisonadora y adaptacion a los stands), minimapa con muros y formas, autoguardado por oleada con CONTINUAR, calidad adaptativa, diez logros nuevos (63 en total), economia del menu reequilibrada y optimizacion del bucle con pool de balas y rejilla espacial.",
-    "android":  {
-                    "url":  "https://github.com/Ianxd1509/AC/releases/download/v2.0.15/virus.apk",
-                    "sha256":  "d7ca91c5edcf6fe8f0a6e9a66eceb6badaa19d674574beb70040b89da24307cc"
-                },
-    "windows":  {
-                    "url":  "https://github.com/Ianxd1509/AC/releases/download/v2.0.15/virus_windows.zip",
-                    "sha256":  "90b0b5dd36d3e21d08afbdd6e2eaf7f322de615a6e2e3c22352b5697220a9b20"
-                }
+    "version": "2.0.16",
+    "notes": "VIRUS V2.0.16: lote grande de contenido y pulido. Experiencia de run: evoluciones de arma con conjuntos, reroll de las subidas, resumen final con build y causa de muerte, rachas de bajas, afijos de elite, codex completo, quests de capitulo con recompensas, cofres animados, reto diario con semilla y modos Boss Rush y Supervivencia. Vicente cierra como jefe final con fases con nombre, laser rotatorio, copia de tu arma, clon corrupto, anulacion, embestida, tajo, ola, rueda de adaptacion estilo Mahoraga y escalado a tu build, con todos sus tempos en BOSS_TIMING. Los stands de Eder ganan capas visuales propias en todos sus slots y formas Requiem, y todas las habilidades de los personajes estrenan firma grafica (Ian con aura morada). Controles tactiles: boton contextual unico y editor de tamano, posicion y visibilidad. Arreglos: menus realineados con la cabecera, entrada tactil que ya no bloquea los botones del HUD en Android, ajustes y progreso con respaldo, modo de juego restaurado, muros dinamicos liberados y varias carreras de estado corregidas. 11 suites de tests en verde.",
+    "android": {
+        "url": "https://github.com/Ianxd1509/AC/releases/download/v2.0.16/virus.apk",
+        "sha256": "2c23a4228f67b3a3972b17a782e3ee7cea3b353eae534750feff699932fb0035"
+    },
+    "windows": {
+        "url": "https://github.com/Ianxd1509/AC/releases/download/v2.0.16/virus_windows.zip",
+        "sha256": "4e6ede7511b4f66ff60a33e6768b10384ae5402364a028b396762e32633da261"
+    }
 }
